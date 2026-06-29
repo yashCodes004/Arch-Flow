@@ -123,5 +123,4 @@ If AI fails or is restricted, deterministic logic ensures system stability.
 ---
 
 ## Author
-
-Sujal Patil
+Yash Shukla
